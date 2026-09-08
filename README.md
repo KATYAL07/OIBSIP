@@ -1,4 +1,4 @@
-# OIBSIP - Python Internship Projects 🐍
+# OIBSIP - Python Projects 🐍
 
 **Developer:** Arnav Katyal  
 A collection of **4 Python projects** built during my internship at **Oasis Infobyte**.
